@@ -1,64 +1,45 @@
+# ⏱️ React Stopwatch Application  
 
-React Stopwatch
-A clean, simple, and responsive stopwatch application built with React.js and styled with Tailwind CSS. This project demonstrates the use of React Hooks (useState and useEffect) to manage state and create an interactive timer.
+A modern and responsive **Stopwatch Web App** that allows users to **Start, Stop, and Reset** the timer.  
+Built with **React.js**, **Tailwind CSS**, and **Vite** 🚀  
 
-(You'll need to add a file named screenshot.png to your repository for the image to display)
+## 🌐 Live Demo  
+[👉 View the demo](https://your-username.github.io/react-stopwatch/)  
 
-✨ Live Demo
-(Replace this URL with your deployed application's link)
 
-Features
-Start/Stop Functionality: Easily start and pause the timer with a single, dynamically changing button.
+## 📸 Preview  
+![App Screenshot](screenshot.png)  
 
-Reset: Instantly reset the stopwatch back to zero.
 
-Accurate Time Display: Displays elapsed time in a MM:SS:CS (Minutes:Seconds:Centiseconds) format.
+## ✨ Features  
+- ✅ **Dynamic Controls**: Start, Stop, and Reset the stopwatch with interactive buttons.  
+- ✅ **Clean UI**: Simple and modern interface styled with Tailwind CSS.  
+- ✅ **State-based Styling**: Button colors reflect the timer’s current state.  
 
-Modern UI: Styled with Tailwind CSS for a clean and responsive design that works on all screen sizes.
 
-State-Driven Colors: The "Start" button is green, and the "Stop" button is red, providing clear visual feedback to the user.
+## 🛠️ Technologies Used  
+- ⚛️ **React.js** – component-based logic and structure.  
+- 💨 **Tailwind CSS** – utility-first styling and layout.  
+- ⚡ **Vite** – fast development server and build tool.  
+- 🧩 **JavaScript (ES6+)** – timer logic and interactivity.  
 
-Technologies Used
-React.js: A JavaScript library for building user interfaces.
+## 📂 Project Setup  
 
-React Hooks: useState for managing component state (time, running status) and useEffect for handling the timer interval side-effect.
+The project follows a standard **Vite + React** structure.
 
-Tailwind CSS: A utility-first CSS framework for rapid and responsive UI development.
 
-HTML5 & CSS3
+### Installation & Usage
 
-JavaScript (ES6+)
+```bash
+# 1️⃣ Clone the repository
+git clone https://github.com/kenith-leon/stopwatch.git
 
-Getting Started
-To get a local copy up and running, follow these simple steps.
+# 2️⃣ Move into the project folder
+cd stopwatch
 
-Prerequisites
-Make sure you have Node.js and npm installed on your machine. You can download them from nodejs.org.
-
-Installation
-Clone the repository
-
-Bash
-
-git clone https://github.com/your-username/your-repository-name.git
-Navigate into the project directory
-
-Bash
-
-cd your-repository-name
-Install NPM packages
-
-Bash
-
+# 3️⃣ Install dependencies
 npm install
-Running the Application
-To start the local development server, run the following command.
 
-Bash
-
-# If you are using Vite
+# 4️⃣ Start the development server
 npm run dev
 
-# If you are using Create React App
-npm start
-The application will open in your default browser at http://localhost:5173 (for Vite) or http://localhost:3000 (for Create React App).
