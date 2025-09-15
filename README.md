@@ -4,11 +4,11 @@ A modern and responsive **Stopwatch Web App** that allows users to **Start, Stop
 Built with **React.js**, **Tailwind CSS**, and **Vite** 🚀  
 
 ## 🌐 Live Demo  
-[👉 View the demo](https://your-username.github.io/react-stopwatch/)  
+[👉 View the demo](https://kenithleon.github.io/stop-watch/)  
 
 
 ## 📸 Preview  
-![App Screenshot](screenshot.png)  
+![App Screenshot](https://github.com/kenithleon/react-stop-watch/blob/557e5df35e4558e0dfc1ee88319e7a6438fc1ccb/Screenshot%202025-09-15%20121118.png)  
 
 
 ## ✨ Features  
