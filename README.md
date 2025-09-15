@@ -3,6 +3,8 @@
 A modern and responsive **Stopwatch Web App** that allows users to **Start, Stop, and Reset** the timer.  
 Built with **React.js**, **Tailwind CSS**, and **Vite** 🚀  
 
+## 🌐 Live Demo  
+[👉 View the demo](https://react-stop-watch-01.netlify.app/)
 
 ## 📸 Preview  
 ![App Screenshot](https://github.com/kenithleon/react-stop-watch/blob/557e5df35e4558e0dfc1ee88319e7a6438fc1ccb/Screenshot%202025-09-15%20121118.png)  
